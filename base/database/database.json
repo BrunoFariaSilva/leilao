@@ -1,0 +1,37 @@
+[
+     {
+          "winner": "teresa",
+          "jewel": "copos",
+          "price": "15",
+          "payment": "True",
+          "date_time": "150825"
+     },
+     {
+          "winner": "tomas",
+          "jewel": "pudim",
+          "price": "25",
+          "payment": "True",
+          "date_time": "190825"
+     },
+     {
+          "winner": "antao",
+          "jewel": "bolo",
+          "price": "20",
+          "payment": "False",
+          "date_time": "190825"
+     },
+     {
+          "winner": "agostinho",
+          "jewel": "livro",
+          "price": "50",
+          "payment": "False",
+          "date_time": "190825"
+     },
+     {
+          "winner": "pe pio",
+          "jewel": "assado",
+          "price": "50",
+          "payment": "True",
+          "date_time": "190825"
+     }
+]
