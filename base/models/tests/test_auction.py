@@ -1,4 +1,4 @@
-from Leilao.base.models.auction import Auction
+from base.models.auction import Auction
 
 
 def test_delete_winning_bid():

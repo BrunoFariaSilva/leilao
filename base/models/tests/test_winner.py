@@ -1,4 +1,4 @@
-from Leilao.base.models.winner import Winner
+from base.models.winner import Winner
 
 
 def test_init():

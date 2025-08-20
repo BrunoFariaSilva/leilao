@@ -1,5 +1,5 @@
 from argparse import ArgumentParser
-from Leilao.app.dao.dao_auction_json import DaoAuctionJson
+from app.dao.dao_auction_json import DaoAuctionJson
 
 
 class Cli:

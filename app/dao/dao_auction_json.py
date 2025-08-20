@@ -1,8 +1,8 @@
 from datetime import datetime
 
-from Leilao.app.dao.dao_auction import DaoAuction
-from Leilao.base.database.database_json import DataBaseJson
-from Leilao.base.models.winning_bid import WinningBid
+from app.dao.dao_auction import DaoAuction
+from base.database.database_json import DataBaseJson
+from base.models.winning_bid import WinningBid
 
 
 class DaoAuctionJson(DaoAuction):
@@ -47,7 +47,7 @@ class DaoAuctionJson(DaoAuction):
                 dictionary.update({"winner": winner,
                 "jewel": jewel,
                 "price": price,
-                "payment": payment}),
+                "payment": payment})
 
                 break
         self.database.write_in_base(wb_list)
@@ -72,11 +72,11 @@ class DaoAuctionJson(DaoAuction):
         date_time = None
 
         for item in dict_list:
-            if type(item.get("date_time")) == str:
-                date_time = datetime.strptime(item.get("date_time"), "%d%m%y")
+            if type(item.get("date_time")) is str:
+                date_time = datetime.strptime(str(item.get("date_time")).replace('/', '').replace('-', '').replace('.', ''), "%d%m%y")
 
             bid = WinningBid(item.get("jewel"), item.get("winner"),
-                             item.get("price"), item.get("payment"), date_time)
+                            item.get("price"), item.get("payment"), date_time)
             wb_list.append(bid)
 
         return wb_list

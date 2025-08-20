@@ -1,0 +1,48 @@
+[
+     {
+          "auction": 1,
+          "name": "copos",
+          "price": "15",
+          "date_time": "150825"
+     },
+     {
+          "auction": 3,
+          "winner": "tomas",
+          "jewel": "pudim",
+          "price": "25",
+          "payment": "True",
+          "date_time": "190825"
+     },
+     {
+          "auction": 3,
+          "winner": "antao",
+          "jewel": "bolo",
+          "price": "20",
+          "payment": "False",
+          "date_time": "190825"
+     },
+     {
+          "auction": 3,
+          "winner": "agostinho",
+          "jewel": "livro",
+          "price": "50",
+          "payment": "False",
+          "date_time": "190825"
+     },
+     {
+          "auction": 3,
+          "winner": "pe pio",
+          "jewel": "assado",
+          "price": "50",
+          "payment": "True",
+          "date_time": "190825"
+     },
+     {
+          "auction": 2,
+          "winner": "LUCAS",
+          "jewel": "NOTEBOOK",
+          "price": "4500",
+          "payment": "True",
+          "date_time": "180525"
+     }
+]

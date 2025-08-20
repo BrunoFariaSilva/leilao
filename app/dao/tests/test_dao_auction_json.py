@@ -1,7 +1,7 @@
-from Leilao.app.dao.dao_auction import DaoAuction
-from Leilao.app.dao.dao_auction_json import DaoAuctionJson
-from Leilao.base.database.database_json import DataBaseJson
-from Leilao.base.models.winning_bid import WinningBid
+from app.dao.dao_auction import DaoAuction
+from app.dao.dao_auction_json import DaoAuctionJson
+from base.database.database_json import DataBaseJson
+from base.models.winning_bid import WinningBid
 
 
 def test_save_winning_bid():

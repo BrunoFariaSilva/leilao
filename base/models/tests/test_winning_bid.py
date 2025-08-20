@@ -1,7 +1,7 @@
 from datetime import datetime
-from Leilao.base.models.jewel import Jewel
-from Leilao.base.models.winner import Winner
-from Leilao.base.models.winning_bid import WinningBid
+from base.models.jewel import Jewel
+from base.models.winner import Winner
+from base.models.winning_bid import WinningBid
 
 
 def test_init():

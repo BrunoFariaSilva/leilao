@@ -1,0 +1,104 @@
+[
+     {
+          "arremate": 1,
+          "auction": 1,
+          "winner": "teresa",
+          "jewel": "copos",
+          "price": "15",
+          "payment": "True",
+          "date_time": "150825"
+     },
+     {
+          "arremate": 1,
+          "auction": 3,
+          "winner": "tomas",
+          "jewel": "pudim",
+          "price": "25",
+          "payment": "True",
+          "date_time": "190825"
+     },
+     {
+          "arremate": 2,
+          "auction": 3,
+          "winner": "antao",
+          "jewel": "bolo",
+          "price": "20",
+          "payment": "False",
+          "date_time": "29.08.25"
+     },
+     {
+          "arremate": 3,
+          "auction": 3,
+          "winner": "agostinho",
+          "jewel": "livro",
+          "price": "50",
+          "payment": "False",
+          "date_time": "190825"
+     },
+     {
+          "arremate": 4,
+          "auction": 3,
+          "winner": "pe pio",
+          "jewel": "assado",
+          "price": "50",
+          "payment": "True",
+          "date_time": "190825"
+     },
+     {
+          "arremate": 1,
+          "auction": 2,
+          "winner": "LUCAS",
+          "jewel": "NOTEBOOK",
+          "price": "4500",
+          "payment": "True",
+          "date_time": "180525"
+     },
+     {
+          "auction": 1,
+          "winner": "LUCAS",
+          "jewel": "livro",
+          "price": "4500",
+          "payment": "True",
+          "date_time": "180525"
+     },
+     {
+          "auction": 4,
+          "winner": "LUCAS",
+          "jewel": "bola",
+          "price": "4500",
+          "payment": "True",
+          "date_time": "180525"
+     },
+     {
+          "auction": 4,
+          "winner": "LUCAS",
+          "jewel": "sorvete",
+          "price": "4500",
+          "payment": "True",
+          "date_time": "180525"
+     },
+     {
+          "auction": 5,
+          "winner": "LUCAS",
+          "jewel": "picol\u00e9",
+          "price": "4500",
+          "payment": "True",
+          "date_time": "180525"
+     },
+     {
+          "auction": 6,
+          "winner": "LUCAS",
+          "jewel": "TV_de_tubo",
+          "price": "4500",
+          "payment": "True",
+          "date_time": "180525"
+     },
+     {
+          "winning_bid": 7,
+          "winner": "Francisco",
+          "jewel": "Crucifixo",
+          "price": "4500",
+          "payment": "True",
+          "date_time": "18/05/25"
+     }
+]
