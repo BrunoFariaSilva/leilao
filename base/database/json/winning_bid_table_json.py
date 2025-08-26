@@ -1,6 +1,6 @@
 import json
 import os
-from Leilao.base.database.json.table import Table
+from base.database.json.table import Table
 
 
 class WinningBidTable(Table):

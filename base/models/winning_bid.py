@@ -1,8 +1,8 @@
 from datetime import datetime
 from operator import itemgetter
-from Leilao.base.database.json.winning_bid_table_json import WinningBidTable
-from Leilao.base.models.jewel import Jewel
-from Leilao.base.models.winner import Winner
+from base.database.json.winning_bid_table_json import WinningBidTable
+from base.models.jewel import Jewel
+from base.models.winner import Winner
 
 
 class WinningBid:

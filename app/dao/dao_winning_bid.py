@@ -1,6 +1,6 @@
 from datetime import datetime
-from Leilao.base.database.json.winning_bid_table_json import WinningBidTable
-from Leilao.base.models.winning_bid import WinningBid
+from base.database.json.winning_bid_table_json import WinningBidTable
+from base.models.winning_bid import WinningBid
 
 
 class DaoWinningBid:

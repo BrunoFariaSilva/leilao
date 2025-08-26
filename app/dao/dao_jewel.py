@@ -1,4 +1,4 @@
-from Leilao.base.database.json.jewel_table import JewelTable
+from base.database.json.jewel_table import JewelTable
 
 
 class DaoJewel:

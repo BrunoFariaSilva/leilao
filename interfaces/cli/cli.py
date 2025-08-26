@@ -1,9 +1,9 @@
 from argparse import ArgumentParser
 
-from Leilao.app.dao.dao_jewel import DaoJewel
-from Leilao.app.dao.dao_winning_bid import DaoWinningBid
-from Leilao.base.models.jewel import Jewel
-from Leilao.base.models.winning_bid import WinningBid
+from app.dao.dao_jewel import DaoJewel
+from app.dao.dao_winning_bid import DaoWinningBid
+from base.models.jewel import Jewel
+from base.models.winning_bid import WinningBid
 
 
 class Cli:

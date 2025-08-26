@@ -1,4 +1,4 @@
-from Leilao.interfaces.cli.cli import Cli
+from interfaces.cli.cli import Cli
 
 
 def main():

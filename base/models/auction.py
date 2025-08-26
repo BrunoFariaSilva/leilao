@@ -1,5 +1,5 @@
 from datetime import datetime
-from Leilao.base.models.winning_bid import WinningBid
+from base.models.winning_bid import WinningBid
 
 
 class Auction:

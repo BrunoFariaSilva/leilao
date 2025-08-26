@@ -1,4 +1,4 @@
-from Leilao.base.models.jewel import Jewel
+from base.models.jewel import Jewel
 
 
 def test_init():

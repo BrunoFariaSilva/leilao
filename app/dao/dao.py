@@ -1,5 +1,5 @@
-from Leilao.base.models.auction import Auction
-from Leilao.base.models.winning_bid import WinningBid
+from base.models.auction import Auction
+from base.models.winning_bid import WinningBid
 
 
 class Dao:
