@@ -1,9 +1,8 @@
-from Leilao.base.database.database_json import DataBaseJson
 from Leilao.base.models.auction import Auction
 from Leilao.base.models.winning_bid import WinningBid
 
 
-class DaoAuction:
+class Dao:
     def __init__(self):
         self.auction = Auction()
 

@@ -1,10 +1,15 @@
 from argparse import ArgumentParser
-from Leilao.app.dao.dao_auction_json import DaoAuctionJson
+
+from Leilao.app.dao.dao_jewel import DaoJewel
+from Leilao.app.dao.dao_winning_bid import DaoWinningBid
+from Leilao.base.models.jewel import Jewel
+from Leilao.base.models.winning_bid import WinningBid
 
 
 class Cli:
     def __init__(self):
-        self.dao_auction_json = DaoAuctionJson()
+        self.dao_winning_bid = DaoWinningBid()
+        self.dao_jewel = DaoJewel()
 
         argument_parser = ArgumentParser()
         self.subparser = argument_parser.add_subparsers(dest= "command")
@@ -24,15 +29,19 @@ class Cli:
         self.args = argument_parser.parse_args()
 
     def add_winning_bid(self):
-        self.dao_auction_json.save_winning_bid(self.args.joia,
-                                               self.args.arrematante,
-                                               self.args.preço,
-                                               self.args.pagamento,
-                                               self.args.data)
+        bid = WinningBid(self.args.joia,self.args.arrematante, self.args.preço,
+                         self.args.pagamento, self.args.data)
+
+        self.dao_winning_bid.save_winning_bid(bid.convert_winning_bid_to_dictionary())
+
+        jewel = Jewel(self.args.joia, bid.index)
+        self.dao_jewel.save(jewel.convert_jewel_to_dict())
+
+        print("Arremate salvo no banco.")
 
     def list_all_winning_bid(self):
-        self.dao_auction_json.see_all_Winning_bid()
+        self.dao_winning_bid.see_all_Winning_bid()
 
     def custom_search(self):
-        winning_bid = self.dao_auction_json.search_winning_bid(self.args.arrematante)
+        winning_bid = self.dao_winning_bid.search_winning_bid(self.args.arrematante)
         print(winning_bid)

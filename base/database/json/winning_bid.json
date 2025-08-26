@@ -1,5 +1,6 @@
 [
      {
+          "index": 0,
           "winner": "teresa",
           "jewel": "copos",
           "price": "15",
@@ -7,6 +8,7 @@
           "date_time": "150825"
      },
      {
+          "index": 1,
           "winner": "tomas",
           "jewel": "pudim",
           "price": "25",
@@ -14,6 +16,7 @@
           "date_time": "190825"
      },
      {
+          "index": 2,
           "winner": "antao",
           "jewel": "bolo",
           "price": "20",
@@ -21,6 +24,7 @@
           "date_time": "190825"
      },
      {
+          "index": 3,
           "winner": "agostinho",
           "jewel": "livro",
           "price": "50",
@@ -28,10 +32,35 @@
           "date_time": "190825"
      },
      {
+          "index": 4,
           "winner": "pe pio",
           "jewel": "assado",
           "price": "50",
           "payment": "True",
           "date_time": "190825"
+     },
+     {
+          "index": 5,
+          "winner": "pablo",
+          "jewel": "cerveja",
+          "price": "30",
+          "payment": "True",
+          "date_time": "210825"
+     },
+     {
+          "index": 6,
+          "winner": "clara",
+          "jewel": "doce",
+          "price": "15",
+          "payment": "True",
+          "date_time": "210825"
+     },
+     {
+          "index": 7,
+          "winner": "faustina",
+          "jewel": "queijo",
+          "price": "14",
+          "payment": "True",
+          "date_time": "260825"
      }
 ]

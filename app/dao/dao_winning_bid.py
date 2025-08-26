@@ -1,39 +1,33 @@
 from datetime import datetime
-
-from Leilao.app.dao.dao_auction import DaoAuction
-from Leilao.base.database.database_json import DataBaseJson
+from Leilao.base.database.json.winning_bid_table_json import WinningBidTable
 from Leilao.base.models.winning_bid import WinningBid
 
 
-class DaoAuctionJson(DaoAuction):
+class DaoWinningBid:
     def __init__(self):
-        super().__init__()
-        self.database = DataBaseJson()
 
-    def save_winning_bid(self, jewel, winner, price, payment, date_time):
+        self.database = WinningBidTable()
 
-        dictionary_wb = (self.auction.create_winning_bid
-                         (jewel, winner, price, payment, date_time))
-
-        wb_list = self.database.read_database()
+    def save_winning_bid(self, dictionary_wb):
+        wb_list = self.database.read_table()
 
         wb_list.append(dictionary_wb)
-        self.database.write_in_base(wb_list)
+        self.database.write_in_table(wb_list)
 
         return dictionary_wb #retorno pra fins de teste
 
     def delete_winning_bid(self, winning_bid: WinningBid):
-        db_list = self.database.read_database()
+        db_list = self.database.read_table()
         dictionary_wb = winning_bid.convert_winning_bid_to_dictionary()
 
-        for item in self.database.read_database():
+        for item in self.database.read_table():
             if item == dictionary_wb:
                 db_list.remove(dictionary_wb)
 
-        return self.database.write_in_base(db_list)
+        return self.database.write_in_table(db_list)
 
     def edit_winning_bid(self, winning_bid: WinningBid):
-        wb_list = self.database.read_database()
+        wb_list = self.database.read_table()
 
         for dictionary in wb_list:
             if winning_bid.convert_winning_bid_to_dictionary() in dictionary:
@@ -50,7 +44,7 @@ class DaoAuctionJson(DaoAuction):
                 "payment": payment}),
 
                 break
-        self.database.write_in_base(wb_list)
+        self.database.write_in_table(wb_list)
 
     def see_all_Winning_bid(self):
         wb_list = self._dictionarys_to_bids()
@@ -68,7 +62,7 @@ class DaoAuctionJson(DaoAuction):
 
     def _dictionarys_to_bids(self) -> list[WinningBid]:
         wb_list = []
-        dict_list = self.database.read_database()
+        dict_list = self.database.read_table()
         date_time = None
 
         for item in dict_list:
